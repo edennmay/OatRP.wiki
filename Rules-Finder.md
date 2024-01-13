@@ -1,1 +1,1 @@
-### 
+### [Basing Rules](https://github.com/edennmay/OatRP/wiki/Basing-Rules)
