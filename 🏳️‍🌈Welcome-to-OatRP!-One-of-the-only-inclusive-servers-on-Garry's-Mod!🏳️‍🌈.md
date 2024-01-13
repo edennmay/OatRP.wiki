@@ -1,5 +1,5 @@
 ## **General Rules:**
-**1. Don't be a bigot (no racism, homophobia, transphobia, etc..)**
+**1. _Don't be a bigot (no racism, homophobia, transphobia, etc..)_**
 
-**2. Respect the pronouns of other players (we are working on a pronoun addon.)**
+**2. _Respect the pronouns of other players (we are working on a pronoun addon.)_**
  
