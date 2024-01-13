@@ -1,1 +1,2 @@
 ### [Rules Finder](https://github.com/edennmay/OatRP/wiki/Rules-Finder)
+### [Home](https://github.com/edennmay/OatRP/wiki/%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88Welcome-to-OatRP!-One-of-the-only-inclusive-servers-on-Garry's-Mod!%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88)
